@@ -1,0 +1,128 @@
+1. What is a 2D array in JavaScript? How can you create one?
+=>
+2D array means an 2-Dimensional array in JavaScript. like as- spiral order, z-type array pattern, n-type array pattern.
+Example = 
+    let nums = [
+        [1, 2, 3],
+        [4, 5, 6],
+        [7, 8, 9],
+    ]
+
+
+2. How do you access elements in a 2D array?
+=> Access elements in a 2-Dimensional Array they can create an rows and columns layout specific array in spiral form matrix or 
+pattern form matrix after then access in element of 2-Dimensional array.
+
+
+3. What are arrays of objects used for in JavaScript?
+=>
+Arrays of objects are used in JavaScript basically the array related collection of an data.
+
+
+4. How can you find an object in an array based on a specific property value?
+=>
+An object in an array based on a specific property value can find with using by loop in execution on a time.
+
+
+5. What is the difference between for...of and for...in loops?
+=>
+for....of loops are means by the loop are strict check in array, objects, nested-objects, etc. 
+syntax = for(let obj of arr) {
+    // comment
+} 
+for....in loops are means by the loop are checked in key, value, etc.
+syntax = for(let key in pairs) {
+    // comment
+}
+
+
+6. How can you add a new property to an existing object?
+=>
+Add a new property to an existing object by using this keyword.
+syntax=> add method
+this.name = "abc";
+this.surname = "xyz";
+this keyword are used in object in the instances of object itself and many other works are used in this keyword in obj form.
+
+
+7. What does the map() function do in JavaScript?
+=>
+The map() function do in JavaScript are used in the all element can access in map method and then after return in new array.
+and map method should be previous array can be modified after than return a new array.
+
+
+8. What is the purpose of the filter() function?
+=>
+The purpose of the filter() function are used in the statement and condition will be checked base of the specific condition 
+in an function.
+
+
+9. How is the reduce() method different from map() and filter()?
+=>
+reduce() method are should be an single value are perform in pair of the element. And,
+map() method are return in a new array can be modified array.
+filter() method are condition will be checked in base of specific condition of an function.
+
+
+10. What is JSON and how is it related to JavaScript objects?
+=>
+JSON are stand for JavaScript Object Notation.
+It is related to JavaScript objects are the data will be stored in localstorage by using stringify and same data out in 
+localstorage by using parse data json are written in fully string form.
+
+
+11. How do you find the length of a string in JavaScript?
+=>
+The length find of string in JavaScript by using "length" in-built method.
+
+
+12. What is the difference between slice(), substring(), and substr()?
+=>
+slice() = slice() method the element can update, change, remove, by using indexes of an array.
+substring() => substring() method are used in 
+substr() => substr() are used in length of character in executing index.
+
+
+13. How can you convert a string to an array?
+=>
+Convert a string to an array by using "split" in-built method.
+
+
+14. How do you check if a substring exists in a given string?
+=>
+Check if a substring exists in a given string
+
+
+15. What does toUpperCase() and toLowerCase() do?
+=>
+toUpperCase() => All element are convert in Capital letter word.
+toUpperCase() => All element are convert in Small letter word.
+
+
+16. Explain the concept of flags in problem-solving (e.g., using a variable to check if a condition is met).
+=>
+The concept of flags in problem-solving 
+
+
+17. How can a flag variable help control loops or condition checks?
+=>
+Flag variable help control loops or condition checks by using 
+
+
+18. What is template literal and how is it useful for string formatting?
+=>
+Template literals are written in same as string format. It is useful for string formatting because the element name, 
+surname will be show in screen are aalowed in template literal.
+Example => 
+            this.name = "virat"
+            this .surname = "kohli" 
+        console.log(`Hello, ${this.name} ${this.surname}`);
+
+
+19. How can you remove whitespace from the beginning and end of a string?
+=> Remove whitespace from the beginning and end of a string are 
+
+
+20. Explain how to loop through an array of objects to display a particular property?
+=>
+Loop through an array of objects to display a particular property by using forEach() and for...of() method the array of objects to displaya particular property.
